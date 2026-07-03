@@ -157,12 +157,13 @@ In the GUI, **Load Model** points at one of these run directories (it reads `con
 
 # Dataset
 ## Motorica++
-- Motorica++ is based on [Motorica dataset](https://github.com/simonalexanderson/MotoricaDanceDataset/). All copyright of main (motion and audio) dataset belongs to original Motorica Dataset.
+- [Motorica++](https://sj-yoo.info/stream/) is based on [Motorica dataset](https://github.com/simonalexanderson/MotoricaDanceDataset/). All copyright of main (motion and audio) dataset belongs to original Motorica Dataset.
 - Motorica++ is frame-level text annotation, you can find at [here (raw data)](https://drive.google.com/file/d/1bNfNdJeZlC2hRRD3R-YFWxR-hg-HNefB/view?usp=sharing) 
 - If you want preprocessed train/evaluate ready data then please check [here](https://drive.google.com/file/d/1lWTXXB-a1AIUpCOuPjYXoZGfgOGtsjb0/view?usp=sharing)
 - For metric evaluation, we use text-based segmentation. You can find them at [here](https://drive.google.com/file/d/1xlyxcyqizXGc9o3Q6n9lXRk_cc5kBrM6/view?usp=drive_link)
 - If you want to process data from scratch please run './src/preprocessing/data_prep.py'
     - Before running, please properly set the raw dataset path at 'line 240'
+- Please check our [project page](https://sj-yoo.info/stream/) for the examples of Motorica++ dataset
 
 ## HumanML3D
 - We use SMPL format of HumanML3D dataset
