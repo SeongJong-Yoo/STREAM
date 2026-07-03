@@ -1,5 +1,4 @@
-# Structural-Temporal Rhythmic Energy-based Attention for dance Motion generation (STREAM)
-
+# Structural-Temporal Rhythmic Energy-based Attention for dance Motion generation (STREAM) and Motorica++ dataset
 <p align="center">
   <img src="media/Short_demo.gif" width="720" alt="STREAM — Dance Design Studio demo">
   <br>
