@@ -1,12 +1,13 @@
-# Structural-Temporal Rhythmic Energy-based Attention for dance Motion generation (STREAM) and Motorica++ dataset
+# Text Dictates, Music Decorates: Energy-based Attention for Editable Dance Motion Generation and Motorica++ dataset
 <p align="center">
   <img src="media/Short_demo.gif" width="720" alt="STREAM — Dance Design Studio demo">
   <br>
   <em>Dance Design Studio — interactive editing demo.</em>
 </p>
 
+Structural-Temporal Rhythmic Energy-based Attention for dance Motion generation (STREAM) and Motorica++ dataset
 
-This repository contains code for Structure-Temporal Rhythmic Energy-based Attention for Dance Motion Generation. The code is provided without any warranty. If using this code, please cite our work as shown below. For more information and results please visit our [project website](https://sj-yoo.info/stream/) or check our [paper](https://arxiv.org/abs/2606.22726)
+This repository contains code for "Text Dictates, Music Decorates: Energy-based Attention for Editable Dance Motion Generation". The code is provided without any warranty. If using this code, please cite our work as shown below. For more information and results please visit our [project website](https://sj-yoo.info/stream/) or check our [paper](https://arxiv.org/abs/2606.22726)
 
 
     @inproceedings{yoo2026stream,
